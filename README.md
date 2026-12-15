@@ -21,6 +21,8 @@
 * **Python & R Data Stack:** Pandas, NumPy, Matplotlib, Seaborn, Plotly, Scikit-learn, Tidyverse, ggplot2
 
 <img src="https://skillicons.dev/icons?i=py,r,gcp&perline=8" />
+<img src="./assets/powerbi.png" alt="Power BI" height="48" />
+<img src="./assets/looker.png" alt="Looker" height="48" />
 
 ### Artificial Intelligence & Agents
 * **AI & Automation:** AI Agents, Agentic AI, LLMs, Prompt Engineering, Machine Learning
