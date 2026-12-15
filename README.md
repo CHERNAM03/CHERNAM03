@@ -8,7 +8,6 @@
 
 ## Connect with me
 
-* [LinkedIn](https://www.linkedin.com/in/votre-profil/)
 * [Portfolio / Website](https://votre-site.com)
 
 ---
