@@ -2,6 +2,7 @@
 
 - 👀 I’m interested in Data & AI projects (Data Analysis, Data Science, BI, Statistics)
 - 📊 Turning complex datasets into clear, actionable insights through **Data Storytelling**
+- 🎓 **Master's Degree (Bac +5)** in Statistical Methods for Finance & Industry | **Research** in Quantitative Economics | **POEC Data Analyst** 
 - 🎓 Certified Application Designer & Developer (RNCP) — Full-Stack JavaScript & Data ecosystem
 - 🌱 I’m currently learning AI Agents and Agentic AI
 
@@ -10,6 +11,15 @@
 ## Connect with me
 
 - [Portfolio / Website](https://votre-site.com)
+
+---
+
+## Background & Academic Profile
+
+- **Master's Degree (Bac +5) — Méthodes Statistiques pour la Finance et l'Industrie :** Modélisation statistique, analyse du risque, contrôle qualité et décision en environnement financier et industriel.
+- **Recherche en Économie Quantitative :** Économétrie, analyse de séries temporelles, modélisation quantitative et exploitation de données économiques.
+- **POEC Data Analyst :** Consolidation opérationnelle en analyse de données, visualisation décisionnelle (BI), requêtage SQL et restitution métier.
+- **Concepteur Développeur d'Applications (RNCP) :** Développement Full-Stack JavaScript et intégration d'écosystèmes applicatifs et data.
 
 ---
 
