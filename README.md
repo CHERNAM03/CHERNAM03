@@ -16,10 +16,10 @@
 
 ## Background & Academic Profile
 
-- **Master's Degree (Bac +5) — Méthodes Statistiques pour la Finance et l'Industrie :** Modélisation statistique, analyse du risque, contrôle qualité et décision en environnement financier et industriel.
-- **Recherche en Économie Quantitative :** Économétrie, analyse de séries temporelles, modélisation quantitative et exploitation de données économiques.
-- **POEC Data Analyst :** Consolidation opérationnelle en analyse de données, visualisation décisionnelle (BI), requêtage SQL et restitution métier.
-- **Concepteur Développeur d'Applications (RNCP) :** Développement Full-Stack JavaScript et intégration d'écosystèmes applicatifs et data.
+- **Master's Degree (Bac +5) — Statistical Methods for Finance and Industry:** Statistical modeling, risk analysis, quality control, and data-driven decision-making in financial and industrial environments.
+- **Research in Quantitative Economics:** Econometrics, time series analysis, quantitative modeling, and economic data exploitation.
+- **POEC Data Analyst:** Hands-on consolidation in data analysis, business intelligence (BI), SQL querying, and actionable stakeholder reporting.
+- **Certified Application Designer & Developer (RNCP):** Full-Stack JavaScript development and integration of application and data ecosystems.
 
 ---
 
