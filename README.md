@@ -14,15 +14,6 @@
 
 ---
 
-## Background & Academic Profile
-
-- **Master's Degree (Bac +5) — Statistical Methods for Finance and Industry:** Statistical modeling, risk analysis, quality control, and data-driven decision-making in financial and industrial environments.
-- **Research in Quantitative Economics:** Econometrics, time series analysis, quantitative modeling, and economic data exploitation.
-- **POEC Data Analyst:** Hands-on consolidation in data analysis, business intelligence (BI), SQL querying, and actionable stakeholder reporting.
-- **Certified Application Designer & Developer (RNCP):** Full-Stack JavaScript development and integration of application and data ecosystems.
-
----
-
 ## Skills
 
 ### Data Analysis & Data Storytelling
@@ -68,3 +59,11 @@
   <img src="https://skillicons.dev/icons?i=postman,docker,git,github,vscode,notion&perline=8" height="48" alt="Postman, Docker, Git, GitHub, VS Code, Notion" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" height="48" width="48" alt="Jupyter Notebook" />
 </p>
+
+### GitHub Stats
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=CHERNAM03&theme=dark&hide_border=true" alt="GitHub Streak" height="180" />
+  <img src="https://githubcard.com/CHERNAM03.svg" alt="GitHub Profile Card" height="180" />
+</p>
+
